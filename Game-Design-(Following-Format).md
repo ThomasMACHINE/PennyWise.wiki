@@ -1,5 +1,5 @@
 ## Overview
-*Penny for your thoughts*, *Names here: Susanne Skjold Edvardsen*
+*Penny for your thoughts*, *Names: Susanne Skjold Edvardsen, Ole Anders Hvalsmarken, Fredrik Lønnemo and Thomas Vincent	Lien *
 
 ### Game Concept
 The game is a simple Puzzler where you can interact with elements like crates and guards to make your way through each level.
