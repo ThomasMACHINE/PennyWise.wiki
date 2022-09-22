@@ -12,7 +12,7 @@ The main ability of the dragon is to be able to change sizes and abilities based
 
 The dragon has 3 distinct sizes, perhaps the 3d model can be scaled up until it reaches the next shape and then swap to the next size. Each size has different qualities and abilities as illustrated below. If the game is able to implement a proper story, a fourth final dragon design may be developed for the finale. 
 
-|               | Smal          | Medium        | Large         | Final Form (Finale) |
+|               | Small          | Medium        | Large         | Final Form (Finale) |
 | ------------- | ------------- | ------------- | ------------- | ------------------- |
 | Glide         | Yes           | No            |  No           | Yes                 |
 | Double Jump   | No            | Yes           | No            | Yes                 |
