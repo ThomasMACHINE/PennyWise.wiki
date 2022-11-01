@@ -12,6 +12,7 @@
 ![](https://cdn.discordapp.com/attachments/819158703105376276/1035497028354064455/Carry.png)
 
 ![](https://cdn.discordapp.com/attachments/400955140313448448/1036978835972948049/GoldGolem.png)
+![](https://cdn.discordapp.com/attachments/1020270656467767332/1037099612223320144/GuardIcon.png)
 ![](https://cdn.discordapp.com/attachments/400955140313448448/1036978905988476961/SmalDragonIcon.png)
 ![](https://cdn.discordapp.com/attachments/1020270656467767332/1037084667624566824/MediumDragonIcon.png)
 ![](https://cdn.discordapp.com/attachments/1020270656467767332/1037091521821954089/LargeDragonIcon.png)
