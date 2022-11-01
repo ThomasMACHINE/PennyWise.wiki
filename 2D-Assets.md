@@ -13,6 +13,8 @@
 
 ![](https://cdn.discordapp.com/attachments/400955140313448448/1036978835972948049/GoldGolem.png)
 ![](https://cdn.discordapp.com/attachments/400955140313448448/1036978905988476961/SmalDragonIcon.png)
+![](https://cdn.discordapp.com/attachments/1020270656467767332/1037084667624566824/MediumDragonIcon.png)
+![](https://cdn.discordapp.com/attachments/1020270656467767332/1037091521821954089/LargeDragonIcon.png)
 
 ![UI](https://user-images.githubusercontent.com/60709685/191289162-3731b369-0360-4583-b433-c8282bf82858.png)
 ![UI small](https://user-images.githubusercontent.com/60709685/191289211-63950cd4-2ccb-4bd3-a83d-d94570a39833.png)
