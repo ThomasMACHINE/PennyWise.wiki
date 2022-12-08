@@ -1,3 +1,8 @@
-Welcome to the PennyWise wiki!
+Welcome to the Penny for your wish wiki!
 
-More to come later. For now this is a work in progress.
+Please check out the folders on the right! 
+
+This way->
+
+>>>>>>>_____________________\`-._
+>>>>>>>                     /.-'
