@@ -1,4 +1,4 @@
-Here is an overview over the current game design and ideas that the group has made.
+Here is an overview over the original game design and ideas that the group has made.
 
 # Summary:
 
